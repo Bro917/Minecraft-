@@ -2,6 +2,8 @@ name: Unpack project
 on:
   push:
     branches: [main]
+permissions:
+  contents: write
 jobs:
   unpack:
     runs-on: ubuntu-latest
