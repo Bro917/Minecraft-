@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " PG",
+    "PIG",
+    " PG"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraftplus:titanium_plate"
+    },
+    "I": {
+      "item": "minecraftplus:circuit_board"
+    },
+    "G": {
+      "item": "minecraft:gunpowder"
+    }
+  },
+  "result": {
+    "id": "minecraftplus:grenade",
+    "count": 1
+  }
+}

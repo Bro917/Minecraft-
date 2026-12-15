@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "minecraftplus:alien_ore"
+  },
+  "result": {
+    "id": "minecraftplus:alien_ingot"
+  },
+  "experience": 0.8,
+  "cookingtime": 200
+}

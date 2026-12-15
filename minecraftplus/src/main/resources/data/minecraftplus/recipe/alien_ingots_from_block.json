@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraftplus:alien_block"
+    }
+  ],
+  "result": {
+    "id": "minecraftplus:alien_ingot",
+    "count": 9
+  }
+}

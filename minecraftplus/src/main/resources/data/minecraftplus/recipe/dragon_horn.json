@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraftplus:crystalline_shard"
+    },
+    {
+      "item": "minecraftplus:crystalline_shard"
+    },
+    {
+      "item": "minecraftplus:alien_gem"
+    },
+    {
+      "item": "minecraftplus:titanium_plate"
+    }
+  ],
+  "result": {
+    "id": "minecraftplus:dragon_horn",
+    "count": 1
+  }
+}

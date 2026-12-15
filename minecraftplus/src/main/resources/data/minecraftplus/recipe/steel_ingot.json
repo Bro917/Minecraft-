@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IC"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "minecraftplus:circuit_board"
+    }
+  },
+  "result": {
+    "id": "minecraftplus:steel_ingot",
+    "count": 1
+  }
+}

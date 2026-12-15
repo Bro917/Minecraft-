@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CGC",
+    "C C"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraftplus:circuit_board"
+    },
+    "G": {
+      "item": "minecraft:ghast_tear"
+    }
+  },
+  "result": {
+    "id": "minecraftplus:amulet_regeneration",
+    "count": 1
+  }
+}

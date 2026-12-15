@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "PIC",
+    "PSS"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraftplus:titanium_plate"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "minecraftplus:circuit_board"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "minecraftplus:sniper",
+    "count": 1
+  }
+}

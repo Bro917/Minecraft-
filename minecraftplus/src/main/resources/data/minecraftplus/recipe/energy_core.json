@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RGR",
+    "GRG",
+    "RGR"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "G": {
+      "item": "minecraftplus:alien_gem"
+    }
+  },
+  "result": {
+    "id": "minecraftplus:energy_core",
+    "count": 1
+  }
+}

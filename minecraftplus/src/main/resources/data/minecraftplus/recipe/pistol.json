@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " PI",
+    "  C",
+    "  S"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraftplus:titanium_plate"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "minecraftplus:circuit_board"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "minecraftplus:pistol",
+    "count": 1
+  }
+}

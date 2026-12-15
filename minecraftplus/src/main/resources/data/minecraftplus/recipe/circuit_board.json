@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "RIR",
+    "RRR"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "I": {
+      "item": "minecraftplus:steel_ingot"
+    }
+  },
+  "result": {
+    "id": "minecraftplus:circuit_board",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "minecraftplus:alien_ore"
+  },
+  "result": {
+    "id": "minecraftplus:alien_ingot"
+  },
+  "experience": 1.0,
+  "cookingtime": 100
+}

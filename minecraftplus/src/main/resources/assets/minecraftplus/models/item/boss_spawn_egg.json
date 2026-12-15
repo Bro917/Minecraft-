@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/template_spawn_egg",
+  "textures": {
+    "layer0": "minecraftplus:item/boss_spawn_egg"
+  }
+}

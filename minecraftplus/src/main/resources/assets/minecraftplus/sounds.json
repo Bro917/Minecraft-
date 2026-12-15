@@ -1,0 +1,62 @@
+{
+  "charge_up": {
+    "sounds": [
+      "minecraftplus:charge_up"
+    ],
+    "category": "neutral"
+  },
+  "gunshot": {
+    "sounds": [
+      "minecraftplus:gunshot"
+    ],
+    "category": "neutral"
+  },
+  "explosion": {
+    "sounds": [
+      "minecraftplus:explosion"
+    ],
+    "category": "neutral"
+  },
+  "robot_beep": {
+    "sounds": [
+      "minecraftplus:robot_beep"
+    ],
+    "category": "neutral"
+  },
+  "monster_growl": {
+    "sounds": [
+      "minecraftplus:monster_growl"
+    ],
+    "category": "neutral"
+  },
+  "boss_roar": {
+    "sounds": [
+      "minecraftplus:boss_roar"
+    ],
+    "category": "neutral"
+  },
+  "laser": {
+    "sounds": [
+      "minecraftplus:laser"
+    ],
+    "category": "neutral"
+  },
+  "engine": {
+    "sounds": [
+      "minecraftplus:engine"
+    ],
+    "category": "neutral"
+  },
+  "teleport": {
+    "sounds": [
+      "minecraftplus:teleport"
+    ],
+    "category": "neutral"
+  },
+  "alien_ambient": {
+    "sounds": [
+      "minecraftplus:alien_ambient"
+    ],
+    "category": "neutral"
+  }
+}

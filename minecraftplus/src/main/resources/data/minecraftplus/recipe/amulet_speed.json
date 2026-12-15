@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CGC",
+    "C C"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraftplus:circuit_board"
+    },
+    "G": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "result": {
+    "id": "minecraftplus:amulet_speed",
+    "count": 1
+  }
+}
